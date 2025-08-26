@@ -1,2 +1,3 @@
 # test_repo
-este es mi repo y mi primer cambio
+este es un cambio en mi rama personal
+
